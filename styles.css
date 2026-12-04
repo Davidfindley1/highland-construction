@@ -1526,3 +1526,6 @@ body.lightbox-open { overflow: hidden; }
 
 .section-teal .financing-mention h3 { color: var(--blue); }
 .section-teal .financing-mention p { color: rgba(255, 255, 255, 0.88); }
+
+/* FAQ: single column of cards */
+.benefit-grid.faq-grid { grid-template-columns: 1fr; max-width: 50rem; }
