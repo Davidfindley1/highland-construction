@@ -1529,3 +1529,96 @@ body.lightbox-open { overflow: hidden; }
 
 /* FAQ: single column of cards */
 .benefit-grid.faq-grid { grid-template-columns: 1fr; max-width: 50rem; }
+
+/* Subcontractor application */
+.sub-steps {
+  margin: 1rem 0 0;
+  padding: 0 0 0 1.25rem;
+  color: var(--ink-muted);
+  max-width: 50rem;
+}
+.sub-steps li { margin: 0.55rem 0; }
+.sub-block { margin-top: 2rem; }
+.sub-form { display: grid; gap: 1.5rem; }
+.form-section {
+  display: grid;
+  gap: 1rem;
+  padding-top: 1.35rem;
+  border-top: 1px solid var(--line);
+}
+.form-section h3 {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  margin: 0;
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--teal-dark);
+}
+.form-section .step {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  width: 1.9rem;
+  height: 1.9rem;
+  border-radius: 50%;
+  background: var(--teal);
+  color: var(--white);
+  font-size: 0.9rem;
+}
+.sub-form .req { color: #B3261E; font-weight: 700; letter-spacing: 0; }
+.field-hint { font-size: 0.82rem; color: var(--ink-muted); }
+.form-note-strong { font-weight: 600; color: var(--teal-dark); margin-top: 0.25rem; }
+.check-group, .ref-group {
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 0.9rem 1rem 1rem;
+  margin: 0;
+  min-width: 0;
+}
+.check-group legend, .ref-group legend {
+  padding: 0 0.4rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--teal-dark);
+}
+.ref-group { display: grid; gap: 0.9rem; }
+.check-grid { display: grid; gap: 0.15rem 1rem; grid-template-columns: 1fr 1fr; }
+.check-grid-wide { grid-template-columns: 1fr; }
+.check {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  min-height: 2.75rem;
+  font-size: 0.98rem;
+  cursor: pointer;
+}
+.check input { width: 1.25rem; height: 1.25rem; flex: none; accent-color: var(--teal); }
+.check-solo { align-items: flex-start; padding: 0.4rem 0; }
+.check-solo input { margin-top: 0.15rem; }
+.group-error { margin: 0.5rem 0 0; color: #B3261E; font-size: 0.9rem; }
+.group-error[hidden], .form-error[hidden] { display: none !important; }
+.form-error { margin: 0; color: #B3261E; font-weight: 600; }
+.license-fields { display: grid; gap: 1rem; }
+.license-fields.is-muted { opacity: 0.45; }
+.file-input { padding: 0.6rem 0.7rem; background: var(--cream); }
+.sub-submit { display: grid; gap: 0.8rem; justify-items: start; padding-top: 0.5rem; border-top: 1px solid var(--line); }
+.sub-form .field-row { display: grid; gap: 1rem; }
+.sub-form .field-row:has(> .field:nth-child(3)) { grid-template-columns: 1fr; }
+@media (min-width: 32rem) {
+  .sub-form .field-row:has(> .field:nth-child(3)) { grid-template-columns: 1.4fr 0.6fr 0.8fr; }
+}
+@media (min-width: 48rem) {
+  .check-grid { grid-template-columns: repeat(3, 1fr); }
+  .check-grid-wide { grid-template-columns: repeat(3, auto); justify-content: start; }
+}
+.form-legend { margin: 0 0 0.35rem; font-size: 0.9rem; font-weight: 600; color: var(--ink); }
+
+/* Keep the full brand name visible now that the nav has one more link */
+@media (min-width: 48rem) {
+  .brand { flex: none; }
+  .site-nav { flex: 1 1 auto; min-width: 0; }
+}
